@@ -10,6 +10,9 @@ other, with different formulations; both find a contradiction in all 63 cases.
 
 > Most derivations and programs were made by AI (Claude, Anthropic) under the author's direction. Not peer reviewed.
 
+A companion result for the additive loop:
+[projective-plane-order-12-additive-loop-not-group](https://github.com/yudaikobayashi/projective-plane-order-12-additive-loop-not-group).
+
 ## Relation to known results
 
 - Baumert and Hall (J. Combin. Theory Ser. A 14 (1973) 273–280) showed by computer that no projective plane of order 10
