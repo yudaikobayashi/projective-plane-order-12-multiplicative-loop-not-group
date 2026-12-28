@@ -1,0 +1,1 @@
+DONE case 42 orbsize 1200 rows 1872 nodes 7 sols 0 sec 0.0

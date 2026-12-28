@@ -1,0 +1,16 @@
+full: solutions=1 notplane=0 nodes=9 0.0s
+sym: found=1 notplane=0 weighted total=1.000 nodes=9 0.0s
+full: solutions=2 notplane=0 nodes=32 0.0s
+sym: found=1 notplane=0 weighted total=2.000 nodes=16 0.0s
+full: solutions=0 notplane=0 nodes=3 0.0s
+sym: found=0 notplane=0 weighted total=0.000 nodes=1 0.0s
+full: solutions=2 notplane=0 nodes=78 0.0s
+sym: found=1 notplane=0 weighted total=2.000 nodes=37 0.0s
+full: solutions=2 notplane=0 nodes=133 0.0s
+sym: found=1 notplane=0 weighted total=2.000 nodes=52 0.0s
+full: solutions=2 notplane=0 nodes=2186 0.1s
+sym: found=1 notplane=0 weighted total=2.000 nodes=119 0.0s
+full: solutions=0 notplane=0 nodes=166081 7.5s
+sym: found=0 notplane=0 weighted total=0.000 nodes=2601 0.1s
+full: solutions=0 notplane=0 nodes=79812 4.4s
+sym: found=0 notplane=0 weighted total=0.000 nodes=953 0.1s

@@ -1,0 +1,1 @@
+case 17 part 30/32 branches 22 of 731 nodes 2712650 solutions 0 notplane 0 weighted 0.000000 sec 28.9 DONE

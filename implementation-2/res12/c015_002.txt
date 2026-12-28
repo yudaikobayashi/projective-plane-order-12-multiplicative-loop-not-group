@@ -1,0 +1,1 @@
+case 15 part 2/32 branches 25 of 785 nodes 5000670 solutions 0 notplane 0 weighted 0.000000 sec 62.1 DONE

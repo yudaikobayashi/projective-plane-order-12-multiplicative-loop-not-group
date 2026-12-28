@@ -1,0 +1,1 @@
+case 9 part 18/32 branches 29 of 917 nodes 10542583 solutions 0 notplane 0 weighted 0.000000 sec 100.6 DONE

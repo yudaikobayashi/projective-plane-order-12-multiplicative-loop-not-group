@@ -1,0 +1,1 @@
+case 5 part 1/4 branches 60 of 238 nodes 140377 solutions 0 notplane 0 weighted 0.000000 sec 2.1 DONE

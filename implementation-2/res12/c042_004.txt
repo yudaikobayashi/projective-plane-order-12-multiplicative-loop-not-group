@@ -1,0 +1,1 @@
+case 42 part 4/32 branches 8 of 255 nodes 21687 solutions 0 notplane 0 weighted 0.000000 sec 0.6 DONE

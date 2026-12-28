@@ -1,0 +1,1 @@
+case 16 part 23/32 branches 24 of 772 nodes 4239350 solutions 0 notplane 0 weighted 0.000000 sec 59.0 DONE

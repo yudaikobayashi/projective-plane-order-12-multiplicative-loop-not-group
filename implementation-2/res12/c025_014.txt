@@ -1,0 +1,1 @@
+case 25 part 14/32 branches 18 of 571 nodes 905004 solutions 0 notplane 0 weighted 0.000000 sec 10.8 DONE

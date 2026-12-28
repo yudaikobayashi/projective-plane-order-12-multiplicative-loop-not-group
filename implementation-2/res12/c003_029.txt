@@ -1,0 +1,1 @@
+case 3 part 29/32 branches 32 of 1031 nodes 15450859 solutions 0 notplane 0 weighted 0.000000 sec 140.9 DONE

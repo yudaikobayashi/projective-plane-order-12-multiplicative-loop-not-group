@@ -1,0 +1,2 @@
+SOL 8 4 6 5 7 3 2 0 1
+DONE case -1 orbsize 0 rows 9 nodes 10 sols 1 sec 0.0

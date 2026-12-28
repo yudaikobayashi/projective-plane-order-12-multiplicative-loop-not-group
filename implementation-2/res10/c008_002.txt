@@ -1,0 +1,1 @@
+case 8 part 2/4 branches 54 of 216 nodes 85533 solutions 0 notplane 0 weighted 0.000000 sec 1.4 DONE

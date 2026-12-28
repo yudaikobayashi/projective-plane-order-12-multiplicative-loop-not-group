@@ -1,0 +1,1 @@
+case 46 part 11/32 branches 5 of 164 nodes 4580 solutions 0 notplane 0 weighted 0.000000 sec 0.2 DONE

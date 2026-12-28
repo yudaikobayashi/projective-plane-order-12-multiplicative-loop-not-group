@@ -1,0 +1,1 @@
+case 37 part 20/32 branches 11 of 355 nodes 164229 solutions 0 notplane 0 weighted 0.000000 sec 2.4 DONE

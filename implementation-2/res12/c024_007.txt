@@ -1,0 +1,1 @@
+case 24 part 7/32 branches 19 of 611 nodes 1126186 solutions 0 notplane 0 weighted 0.000000 sec 12.8 DONE

@@ -1,0 +1,1 @@
+case 41 part 3/32 branches 9 of 268 nodes 28739 solutions 0 notplane 0 weighted 0.000000 sec 0.9 DONE

@@ -1,0 +1,1 @@
+case 4 part 11/32 branches 31 of 981 nodes 13658388 solutions 0 notplane 0 weighted 0.000000 sec 130.1 DONE

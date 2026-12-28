@@ -1,0 +1,1 @@
+case 20 part 6/32 branches 22 of 690 nodes 2658078 solutions 0 notplane 0 weighted 0.000000 sec 27.9 DONE
